@@ -1,0 +1,13 @@
+# Deployment-specific configuration and credentials
+**/config.go
+*.key
+*.pem
+gerador/xpendables/
+
+# Build outputs and local tooling
+*.exe
+client/scaivsq
+gerador/gerador
+client/scaivsq_*
+gerador/scaivsq_*
+.idea/

@@ -1,0 +1,20 @@
+package main
+
+import "time"
+
+// Copy to config.go and replace the example network, paths and host settings.
+const (
+	wgInterface  = "wg0"
+	serverPubKey = "REPLACE_WITH_SERVER_WIREGUARD_PUBLIC_KEY"
+	endpoint     = "vpn.example.com:51820"
+	clientIP     = "192.0.2.20"
+	allowedIPs   = "192.0.2.0/24"
+	keepalive    = 25
+
+	sshAuthPath  = "/home/example-user/.ssh/authorized_scaivsq_keys"
+	tempDir      = "/dev/shm"
+	otaDir       = "/srv/scaivsq/ota"
+	watchdogTimer = "scaivsq-watchdog.timer"
+	otaCodeLength = 12
+	otaLifetime   = 60 * time.Second
+)

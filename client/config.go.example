@@ -1,0 +1,12 @@
+package main
+
+// Copy to config.go and replace every example value for your deployment.
+// The SSH host key must be the verified public host key of your SSH server.
+const (
+	otaEndpoint = "https://example.com/ota/"
+	sshHost     = "192.0.2.10"
+	sshUser     = "example-user"
+	sshPort     = 22
+	wgBin       = `C:\Program Files\WireGuard\wireguard.exe`
+	sshHostKey  = "192.0.2.10 ssh-ed25519 REPLACE_WITH_VERIFIED_HOST_PUBLIC_KEY"
+)
