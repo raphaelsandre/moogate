@@ -2,7 +2,17 @@
 
 **Sandre Cryptograph Auto Ingress Validation and Secure Quit**
 
+Ephemeral infrastructure access powered by Go, WireGuard, OpenSSH, systemd and one surprisingly competent cow.
+
 SCAIVSQ is an experimental Go project for issuing short-lived WireGuard and SSH access, with a cow keeping count. The repository name is Moogate; the application name and terminal art remain SCAIVSQ.
+
+
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
+![WireGuard](https://img.shields.io/badge/WireGuard-88171A?logo=wireguard&logoColor=white)
+![Platform](https://img.shields.io/badge/Server-Linux-FCC624?logo=linux&logoColor=black)
+![Status](https://img.shields.io/badge/Status-Experimental-orange)
+![Cows](https://img.shields.io/badge/Cows-1-brightgreen)
+
 
 ## What is here
 
